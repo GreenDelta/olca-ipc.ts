@@ -228,13 +228,11 @@ export interface Result {
 
   // #region Tag results
 
-
   getTagResultsOfFlow(enviFlow: o.EnviFlow): Promise<o.TagValue[]>;
-
 
   getTagResultsOfImpact(impactCategory: o.Ref): Promise<o.TagValue[]>;
 
-  getTagResultsOfCosts(): Promise<o.TagValue[]>
+  getTagResultsOfCosts(): Promise<o.TagValue[]>;
 
   //#endregion
 

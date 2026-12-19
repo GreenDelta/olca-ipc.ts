@@ -699,7 +699,6 @@ export class IpcResult implements protocol.Result {
 
   //#region Tag Results
 
-
   async getTagResultsOfFlow(enviFlow: o.EnviFlow): Promise<o.TagValue[]> {
     const resp = await this.client._callEach("result/tag-results-of-flow", {
       "@id": this.id,

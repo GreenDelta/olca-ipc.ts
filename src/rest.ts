@@ -734,7 +734,6 @@ export class RestResult implements protocol.Result {
 
   //#region Tag Results
 
-
   async getTagResultsOfFlow(enviFlow: o.EnviFlow): Promise<o.TagValue[]> {
     const resp = await this.client._callEach(
       this.path(["tag-results-of-flow", enviIdOf(enviFlow)]),
